@@ -1,0 +1,60 @@
+# LangChain Core
+langchain
+langchain-core
+langchain-community
+
+# LangChain integrations
+langchain-openai
+langchain-huggingface
+langchain-mistralai
+langchain-google-genai
+
+# Agents / orchestration
+langgraph
+langchain-experimental
+
+# Hugging Face pipelines
+transformers
+torch
+accelerate
+huggingface-hub
+
+# Environment variables
+python-dotenv
+
+# Vector databases
+chromadb
+faiss-cpu
+pinecone-client
+
+# Embeddings
+sentence-transformers
+
+# Document loaders
+pypdf
+docx2txt
+unstructured
+
+# API / Backend
+fastapi
+uvicorn
+
+# Data processing
+numpy
+pandas
+
+# Async and utilities
+requests
+httpx
+tqdm
+
+# UI (optional)
+streamlit
+
+# Logging / monitoring
+langsmith
+tavily
+
+# Serialization
+pydantic
+pyyaml
